@@ -22,7 +22,7 @@ services:
         constraints:
         - node.labels.deployment.target.subsonic == true
       restart_policy:
-        condition: on-failure
+        condition: any
     volumes:
     - /media/Multimedia/Music:/var/music
     - /media/Multimedia/Music/playlists:/var/playlists
